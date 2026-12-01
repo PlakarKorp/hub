@@ -1,7 +1,7 @@
 name: aws
-version: aws/v1.1.5
+version: aws/v1.1.6
 repository: https://github.com/PlakarKorp/integrations-private
-checksum: sha1:28ad8424cb88774009f32fc8b264f8ce5f00484a
+checksum: sha1:e4f5ebc628ea5f54228d2376c16f29c0e6a88f6f
 
 source: proprietary
 maintainer: PlakarKorp
