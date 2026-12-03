@@ -1,0 +1,8 @@
+name: oci
+version: oci/v1.1.0
+repository: https://github.com/PlakarKorp/integrations
+checksum: sha1:ee824820d440a932f1e6cdf41a37066c75e80fbe
+
+source: open
+maintainer: PlakarKorp
+contact: https://github.com/PlakarKorp/integrations/issues
