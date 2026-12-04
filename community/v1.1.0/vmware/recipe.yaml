@@ -1,7 +1,7 @@
 name: vmware
-version: vmware/v1.1.3
+version: vmware/v1.1.4
 repository: https://github.com/PlakarKorp/integrations-private
-checksum: sha1:b189336a1040d5be6446fc92b7576b6fe53ae177
+checksum: sha1:c50c7b38a594b4f1ea23ac16e77bd1a769ee0f51
 
 platforms: [darwin/amd64, darwin/arm64, freebsd/amd64, freebsd/arm64, linux/amd64, linux/arm64, openbsd/amd64, openbsd/arm64]
 
