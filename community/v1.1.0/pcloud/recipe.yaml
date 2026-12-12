@@ -1,7 +1,7 @@
 name: pcloud
-version: v1.1.0
+version: v1.2.0
 repository: https://github.com/sosoihd/plakar-pcloud
-checksum: sha1:9d015b2814e8e36f73a2eca46f68d4ee56e94c6e
+checksum: sha1:042a0c9659f7461ded6b624a53d820ed8a184936
 
 source: open
 maintainer: sosoihd
