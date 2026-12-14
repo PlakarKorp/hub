@@ -1,7 +1,7 @@
 name: xcp-ng
-version: xcp-ng/v1.1.0-alpha.2
+version: xcp-ng/v1.1.0-alpha.3
 repository: https://github.com/PlakarKorp/integrations
-checksum: sha1:57a4bdcdacdfea347592bc877002d8776f9eed6e
+checksum: sha1:ef85e8b2d166a3a33d5dc91ce8be0be7c8a35e92
 
 source: open
 maintainer: PlakarKorp
