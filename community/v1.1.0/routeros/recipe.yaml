@@ -1,8 +1,8 @@
 name: routeros
-version: routeros/v1.1.0-alpha.3
-repository: https://github.com/PlakarKorp/integrations
-checksum: sha1:626580eb8f1efb191cf538f9fdeb9c82a4cf0e26
+version: v1.1.0
+repository: https://github.com/omar-polo/integration-routeros.git
+checksum: sha256:fb50b161fe8d033c2f09f561618e05019427c9e87ed33168598aa275102c682b
 
 source: open
-maintainer: PlakarKorp
-contact: https://github.com/PlakarKorp/integrations/issues
+maintainer: omar-polo
+contact: https://codeberg.org/op/integration-routeros.git/issues
