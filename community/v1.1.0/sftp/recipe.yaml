@@ -1,7 +1,7 @@
 name: sftp
-version: sftp/v1.1.11
+version: sftp/v1.1.12
 repository: https://github.com/PlakarKorp/integrations
-checksum: sha1:31f770e8fffd6146d82a4743f73e2218c3eb0e91
+checksum: sha1:255fa4c38039fe2b104656ed64a9c4739107fc88
 
 source: open
 maintainer: PlakarKorp
