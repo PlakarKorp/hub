@@ -1,7 +1,7 @@
 name: s3
-version: s3/v1.1.13
+version: s3/v1.1.14
 repository: https://github.com/PlakarKorp/integrations
-checksum: sha1:10c25b801a0b775ac20799454880837e7a71c23e
+checksum: sha1:bf678e74909d4b73c48bd26c8309e1d5ebbba1a9
 
 source: open
 maintainer: PlakarKorp
