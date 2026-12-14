@@ -1,7 +1,7 @@
 name: ldap
-version: ldap/v1.1.0-beta.4
+version: ldap/v1.1.0
 repository: https://github.com/PlakarKorp/integrations-private
-checksum: sha1:e29d0c28e6fc799ce9c48bd1617312002e1a1421
+checksum: sha1:f0427533b02915e1b086af07009bd8765499a340
 
 source: proprietary
 maintainer: PlakarKorp
