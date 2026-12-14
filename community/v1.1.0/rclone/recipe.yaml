@@ -1,7 +1,7 @@
 name: rclone
-version: rclone/v1.1.4
+version: rclone/v1.1.5
 repository: https://github.com/PlakarKorp/integrations
-checksum: sha1:d96e6075055a6e2c25b8fe7a4e1b7e3886cfdc77
+checksum: sha1:da0b2589774b528259dbe855f95aba5b470056e7
 
 source: open
 maintainer: PlakarKorp
