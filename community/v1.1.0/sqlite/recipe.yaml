@@ -1,7 +1,7 @@
 name: sqlite
-version: sqlite/v1.1.2
+version: sqlite/v1.1.3
 repository: https://github.com/PlakarKorp/integrations
-checksum: sha1:bd25e69e8fad1c21ea684b5bcc506c79ee86f6a4
+checksum: sha1:b0696bf6c48a532377724ee46cb635997f58a25e
 
 source: open
 maintainer: PlakarKorp
