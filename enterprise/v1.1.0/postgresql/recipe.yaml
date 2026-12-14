@@ -1,7 +1,7 @@
 name: postgresql
-version: postgresql/v1.1.4
+version: postgresql/v1.1.5
 repository: https://github.com/PlakarKorp/integrations
-checksum: sha1:5b9b5f644994fa24ab4a850f1ca7e93793b4612c
+checksum: sha1:1128951994115a8baf140b38a002c23ed4d19ea2
 
 source: open
 maintainer: PlakarKorp
