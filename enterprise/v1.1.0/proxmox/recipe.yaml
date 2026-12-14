@@ -1,7 +1,7 @@
 name: proxmox
-version: v1.1.0-rc.2
+version: v1.1.0
 repository: https://github.com/gillesdubois/plakar-integration-proxmox
-checksum: sha1:64f50b894ec2fa25d19e29e630cd01a05c1cdab2
+checksum: sha1:178e4d53c29555a12d036c84b0a780f5da62d9d9
 
 source: open
 maintainer: gillesdubois
