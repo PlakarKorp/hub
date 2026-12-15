@@ -1,7 +1,7 @@
 name: webdav
-version: webdav/v1.1.0-alpha.5
+version: webdav/v1.1.0
 repository: https://github.com/PlakarKorp/integrations
-checksum: sha1:1e46a2ecd75ac765b067990c3b9c335c39929474
+checksum: sha1:4f42b14047a2600df4a09c7f2487bc2147a7f21a
 
 source: open
 maintainer: PlakarKorp
