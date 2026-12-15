@@ -1,8 +1,0 @@
-name: oracle
-version: oracle/v1.1.2-beta.2
-repository: https://github.com/PlakarKorp/integrations-private
-checksum: sha1:fcbf9bc3c6ac17f4f9e10ddc37a5015e851d5646
-
-source: proprietary
-maintainer: PlakarKorp
-contact: mailto:support@plakar.io
