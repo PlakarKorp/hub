@@ -1,8 +1,0 @@
-name: openshift
-version: openshift/v1.1.2
-repository: https://github.com/PlakarKorp/integrations-private
-checksum: sha1:3779baeac1031a8280ce28b567e67d50ac7ef2fa
-
-source: proprietary
-maintainer: PlakarKorp
-contact: mailto:support@plakar.io
