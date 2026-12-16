@@ -1,7 +1,7 @@
 name: etcd
-version: etcd/v1.1.2
+version: etcd/v1.1.3
 repository: https://github.com/PlakarKorp/integrations
-checksum: sha1:d71d1deac60710b49d97e1a5206306be34fa1c9b
+checksum: sha1:83c861ca0e50144a0c678a6fabfbf633db6c37d4
 
 source: open
 maintainer: PlakarKorp
