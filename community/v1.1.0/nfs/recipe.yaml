@@ -1,7 +1,7 @@
 name: nfs
-version: nfs/v1.1.6
+version: nfs/v1.1.7
 repository: https://github.com/PlakarKorp/integrations
-checksum: sha1:7139d36cbe7039101d7a1fca01e0ada744944cd5
+checksum: sha1:9222859b67e467c9a08f7ac17e971e138ab83f6d
 
 source: open
 maintainer: PlakarKorp
