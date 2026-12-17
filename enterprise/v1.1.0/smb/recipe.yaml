@@ -1,7 +1,7 @@
 name: smb
-version: smb/v1.1.6
+version: smb/v1.1.7
 repository: https://github.com/PlakarKorp/integrations
-checksum: sha1:28a734abda47d394fc72d843bf9bc1f3536c86dc
+checksum: sha1:4a29ea76d03220152dd154902a3eb3712d6934e6
 
 source: open
 maintainer: PlakarKorp
