@@ -1,7 +1,7 @@
 name: ovh
-version: ovh/v1.1.0-beta.10
+version: ovh/v1.1.0-beta.11
 repository: https://github.com/PlakarKorp/integrations-private
-checksum: sha1:c69641d5974c729486155f72b835e08085f4127e
+checksum: sha1:9e7581c58dcd43d54baf2acca9396752cddd1515
 
 source: proprietary
 maintainer: PlakarKorp
