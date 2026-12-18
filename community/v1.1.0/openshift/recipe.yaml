@@ -1,7 +1,7 @@
 name: openshift
-version: openshift/v1.1.4
+version: openshift/v1.1.5
 repository: https://github.com/PlakarKorp/integrations-private
-checksum: sha1:4c8c941882c6366cf48af6717ee21a0685a132b8
+checksum: sha1:0c9977ddcaed60c4bbb976a0d2ee5bdb9473d64a
 
 source: proprietary
 maintainer: PlakarKorp

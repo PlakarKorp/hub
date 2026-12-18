@@ -1,7 +1,7 @@
 name: k8s
-version: k8s/v1.1.16
+version: k8s/v1.1.17
 repository: https://github.com/PlakarKorp/integrations
-checksum: sha1:79022251b3ff3c22852f1247f4c521f38b7e7f01
+checksum: sha1:2e805aa533e3ab00824e774c2caa02822bc4ad36
 
 source: open
 maintainer: PlakarKorp
