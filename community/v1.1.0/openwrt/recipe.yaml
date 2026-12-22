@@ -1,0 +1,8 @@
+name: openwrt
+version: openwrt/v1.1.0-rc.1
+repository: https://github.com/aprx/plakar-integrations
+checksum: sha1:1351737432f7ba4b00dc32b6026f50f190a32690
+
+source: open
+maintainer: aprx
+contact: https://github.com/aprx/plakar-integrations/issues
