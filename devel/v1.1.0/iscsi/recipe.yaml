@@ -1,0 +1,8 @@
+name: iscsi
+version: iscsi/v1.1.1
+repository: https://github.com/poolpOrg/plakar-integrations
+checksum: sha1:fd99cf245f581c03e132c76b12fa80ed771943f4
+
+source: open
+maintainer: poolpOrg
+contact: https://github.com/poolpOrg/plakar-integrations/issues
