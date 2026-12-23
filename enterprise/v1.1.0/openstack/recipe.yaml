@@ -1,7 +1,7 @@
 name: openstack
-version: openstack/v1.1.7
+version: openstack/v1.1.8
 repository: https://github.com/PlakarKorp/integrations
-checksum: sha1:f03fdaff8ca3c994401b7eb0128b2a8a0ddfd9ff
+checksum: sha1:c13c8eff27afd88ceae79cabe3596f7aafac9450
 
 source: open
 maintainer: PlakarKorp
